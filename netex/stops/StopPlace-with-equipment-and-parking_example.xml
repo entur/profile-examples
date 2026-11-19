@@ -115,7 +115,7 @@
                             <placeEquipments>
                                 <TicketingEquipmentRef ref="ENT:TicketingEquipment:101" version="1"/>
                                 <TicketingEquipmentRef ref="ENT:TicketingEquipment:102" version="1"/>
-                                <WaitingEquipmentRef ref="NSR:WaitingRoomEquipment:1" version="1"/>
+                                <WaitingRoomEquipmentRef ref="NSR:WaitingRoomEquipment:1" version="1"/>
                             </placeEquipments>
                         </EquipmentPlace>
                         <EquipmentPlace id="RUT:EquipmentPlace:1" version="1">
