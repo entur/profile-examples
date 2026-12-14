@@ -19,3 +19,7 @@ https://github.com/SIRI-CEN/SIRI/
     https://www.vdv.de/siri.aspx
 
 **PS**: _The "official" SIRI webpage (http://user47094.vs.easily.co.uk/siri/schema/schemas.htm) is NO LONGER UPDATED and its version 2.0 schemas are deprecated!_
+
+## License
+
+The examples are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [LICENSE.txt](LICENSE.txt).
