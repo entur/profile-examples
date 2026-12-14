@@ -30,8 +30,33 @@
                 </Zone>
             </members>
         </GeneralFrame>
-        
-        
+
+        <ServiceCalendarFrame version="1" id="NSR:ServiceCalendarFrame:1">
+            <dayTypes>
+                <DayType version="1" id="NSR:DayType:1">
+                    <properties>
+                        <PropertyOfDay>
+                            <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                        </PropertyOfDay>
+                    </properties>
+                </DayType>
+                <DayType version="1" id="NSR:DayType:2">
+                    <properties>
+                        <PropertyOfDay>
+                            <DaysOfWeek>Saturday</DaysOfWeek>
+                        </PropertyOfDay>
+                    </properties>
+                </DayType>
+                <DayType version="1" id="NSR:DayType:3">
+                    <properties>
+                        <PropertyOfDay>
+                            <DaysOfWeek>Sunday</DaysOfWeek>
+                        </PropertyOfDay>
+                    </properties>
+                </DayType>
+            </dayTypes>
+        </ServiceCalendarFrame>
+
         <SiteFrame version="1" id="NSR:SiteFrame:1">
             <groupsOfStopPlaces>
                 <GroupOfStopPlaces version="1" id="NSR:GroupOfStopPlaces:1234">
@@ -90,7 +115,7 @@
                             <placeEquipments>
                                 <TicketingEquipmentRef ref="ENT:TicketingEquipment:101" version="1"/>
                                 <TicketingEquipmentRef ref="ENT:TicketingEquipment:102" version="1"/>
-                                <WaitingEquipmentRef ref="NSR:WaitingRoomEquipment:1" version="1"/>
+                                <WaitingRoomEquipmentRef ref="NSR:WaitingRoomEquipment:1" version="1"/>
                             </placeEquipments>
                         </EquipmentPlace>
                         <EquipmentPlace id="RUT:EquipmentPlace:1" version="1">
@@ -258,6 +283,41 @@
             <parkings>
                 <!-- ParkAndRide -->
                 <Parking id="NSR:Parking:1" version="1">
+                    <!-- Opening hours: open 06:00-midnight from Monday to Friday, 06:00-22:00 on Saturdays, closed on Sundays. -->
+                    <validityConditions>
+                        <AvailabilityCondition id="NSR:AvailabilityCondition:1" version="1">
+                            <IsAvailable>true</IsAvailable>
+                            <dayTypes>
+                                <DayTypeRef version="1" ref="NSR:DayType:1"/>
+                            </dayTypes>
+                            <timebands>
+                                <!-- DayOffset 1 moves EndTime to the next day: 00:00:00 is midnight at the end of the day. -->
+                                <Timeband id="NSR:Timeband:1" version="1">
+                                    <StartTime>06:00:00</StartTime>
+                                    <EndTime>00:00:00</EndTime>
+                                    <DayOffset>1</DayOffset>
+                                </Timeband>
+                            </timebands>
+                        </AvailabilityCondition>
+                        <AvailabilityCondition id="NSR:AvailabilityCondition:3" version="1">
+                            <IsAvailable>true</IsAvailable>
+                            <dayTypes>
+                                <DayTypeRef version="1" ref="NSR:DayType:2"/>
+                            </dayTypes>
+                            <timebands>
+                                <Timeband id="NSR:Timeband:2" version="1">
+                                    <StartTime>06:00:00</StartTime>
+                                    <EndTime>22:00:00</EndTime>
+                                </Timeband>
+                            </timebands>
+                        </AvailabilityCondition>
+                        <AvailabilityCondition id="NSR:AvailabilityCondition:2" version="1">
+                            <IsAvailable>false</IsAvailable>
+                            <dayTypes>
+                                <DayTypeRef version="1" ref="NSR:DayType:3"/>
+                            </dayTypes>
+                        </AvailabilityCondition>
+                    </validityConditions>
                     <levels>
                         <Level id="NSR:Level:1" version="1">
                             <Name>1</Name>
@@ -300,6 +360,9 @@
                     <TotalCapacity>125</TotalCapacity>
                     <OvernightParkingPermitted>true</OvernightParkingPermitted>
                     <RechargingAvailable>true</RechargingAvailable>
+                    <!-- The driver pays with a mobile device or at a staffed exit booth, by debit card or mobile phone -->
+                    <ParkingPaymentProcess>payByMobileDevice payAtExitBoothManualCollection</ParkingPaymentProcess>
+                    <PaymentMethods>debitCard mobilePhone</PaymentMethods>
                     <ParkingReservation>reservationAllowed</ParkingReservation>
                     <parkingAreas>
                         <ParkingArea id="NSR:ParkingArea:1" version="1">
@@ -331,10 +394,27 @@
                 <!-- Sykkelparkering (utendørs) -->
                 <Parking id="NSR:Parking:2" version="1">
                     <Lighting>poorlyLit</Lighting>
+                    <!-- The parking has bars to lock a bicycle to. The number of bars is unknown, so the bicycle spaces are in ParkingCapacity -->
+                    <placeEquipments>
+                        <CycleStorageEquipment id="NSR:CycleStorageEquipment:2" version="1">
+                            <CycleStorageType>bars</CycleStorageType>
+                        </CycleStorageEquipment>
+                    </placeEquipments>
                     <ParkingVehicleTypes>pedalCycle</ParkingVehicleTypes>
                     <TotalCapacity>20</TotalCapacity>
                     <OvernightParkingPermitted>true</OvernightParkingPermitted>
                     <ParkingReservation>noReservations</ParkingReservation>
+                    <parkingProperties>
+                        <ParkingProperties id="NSR:ParkingProperties:4" version="1">
+                            <spaces>
+                                <ParkingCapacity id="NSR:ParkingCapacity:3" version="1">
+                                    <ParkingUserType>allUsers</ParkingUserType>
+                                    <ParkingVehicleType>pedalCycle</ParkingVehicleType>
+                                    <NumberOfSpaces>20</NumberOfSpaces>
+                                </ParkingCapacity>
+                            </spaces>
+                        </ParkingProperties>
+                    </parkingProperties>
                 </Parking>
 
                 <!-- Sykkelparkering (lukket) -->
