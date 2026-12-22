@@ -2206,7 +2206,7 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 
 					<!-- Sales offer packages/Salgspakker -->
 					
-					<SalesOfferPackages>
+					<salesOfferPackages>
 						<SalesOfferPackage id="FIN:SalesOfferPackage:OneWayTicketBus" version="1">
 							<Name>Enkeltbillett Buss</Name>
 							<distributionAssignments>
@@ -2215,14 +2215,14 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<FulfilmentMethodRef ref="FIN:FulfilmentMethod:Driver"></FulfilmentMethodRef>
 								</DistributionAssignment>
 							</distributionAssignments>
-							<SalesOfferPackageElements>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:OneWayTicketBus">
+							<salesOfferPackageElements>
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:OneWayTicketBus" version="1" order="1">
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:paperTicket"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:BusOneWayTicket"/>
 								</SalesOfferPackageElement>
 								<SalesOfferPackageElementRef ref="FIN:PreassignedFareProduct:BusOneWayTicket" version="1"/>
-							</SalesOfferPackageElements>
+							</salesOfferPackageElements>
 						</SalesOfferPackage>
 						<SalesOfferPackage id="FIN:SalesOfferPackage:Finnmarkskortet@VOK" version="1">
 							<Name>Finnmarkskortet VOK</Name>
@@ -2240,13 +2240,13 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<FulfilmentMethodRef ref="FIN:FulfilmentMethod:sms"></FulfilmentMethodRef>
 								</DistributionAssignment>
 							</distributionAssignments>
-							<SalesOfferPackageElements>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@VOK@mobileApp">
+							<salesOfferPackageElements>
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@VOK@mobileApp" version="1" order="1">
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:mobileApp"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@VOK"/>
 								</SalesOfferPackageElement>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@VOK@smartcard">
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@VOK@smartcard" version="1" order="2">
 									<RequiresValidation>true</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:smartcard"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@VOK"/>
@@ -2255,7 +2255,7 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:sms"/>
 								</SalesOfferPackageElement> -->
-							</SalesOfferPackageElements>
+							</salesOfferPackageElements>
 						</SalesOfferPackage>
 						<SalesOfferPackage id="FIN:SalesOfferPackage:Finnmarkskortet@BARN" version="1">
 							<Name>Finnmarkskortet BARN</Name>
@@ -2278,13 +2278,13 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<FulfilmentMethodRef ref="FIN:FulfilmentMethod:sms"></FulfilmentMethodRef>
 								</DistributionAssignment>
 							</distributionAssignments>
-							<SalesOfferPackageElements>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@BARN@mobileApp">
+							<salesOfferPackageElements>
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@BARN@mobileApp" version="1" order="1">
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:mobileApp"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@BARN"/>
 								</SalesOfferPackageElement>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@BARN@smartcard">
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@BARN@smartcard" version="1" order="2">
 									<RequiresValidation>true</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:smartcard"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@BARN"/>
@@ -2293,7 +2293,7 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:sms"/>
 								</SalesOfferPackageElement> -->
-							</SalesOfferPackageElements>
+							</salesOfferPackageElements>
 						</SalesOfferPackage>
 						<SalesOfferPackage id="FIN:SalesOfferPackage:Finnmarkskortet@HON" version="1">
 							<Name>Finnmarkskortet BARN</Name>
@@ -2316,13 +2316,13 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<FulfilmentMethodRef ref="FIN:FulfilmentMethod:sms"></FulfilmentMethodRef>
 								</DistributionAssignment>
 							</distributionAssignments>
-							<SalesOfferPackageElements>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@HON@mobileApp">
+							<salesOfferPackageElements>
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@HON@mobileApp" version="1" order="1">
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:mobileApp"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@HON"/>
 								</SalesOfferPackageElement>
-								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@HON@smartcard">
+								<SalesOfferPackageElement id="FIN:SalesOfferPackageElement:Finnmarkskortet@HON@smartcard" version="1" order="2">
 									<RequiresValidation>true</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:smartcard"/>
 									<PreassignedFareProductRef ref="FIN:PreassignedFareProduct:Finnmarkskortet@HON"/>
@@ -2331,9 +2331,9 @@ NOTE: THIS IS A PRELIMINARY MAPPING
 									<RequiresValidation>false</RequiresValidation>
 									<TypeOfTravelDocumentRef ref="FIN:TypeOfTravelDocument:sms"/>
 								</SalesOfferPackageElement> -->
-							</SalesOfferPackageElements>
+							</salesOfferPackageElements>
 						</SalesOfferPackage>
-					</SalesOfferPackages>
+					</salesOfferPackages>
 
 				</FareFrame>
 
