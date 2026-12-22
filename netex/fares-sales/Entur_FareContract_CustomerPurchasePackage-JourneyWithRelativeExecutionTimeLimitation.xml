@@ -139,6 +139,11 @@
 
 
         <FareFrame id="ENT:FareFrame:1" version="1">
+            <timeIntervals>
+                <TimeInterval id="ENT:TimeInterval:48hours" version="1">
+                    <Duration>PT48H</Duration>
+                </TimeInterval>
+            </timeIntervals>
             <validableElements>
                 <ValidableElement id="ENT:ValidableElement:SingleRide" version="1">
                     <Name>Single ride</Name>

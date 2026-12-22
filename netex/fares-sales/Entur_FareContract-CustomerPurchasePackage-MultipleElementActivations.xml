@@ -118,6 +118,21 @@
 
         <FareFrame id="ENT:FareFrame:1" version="1">
 
+            <distanceMatrixElements>
+                <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg1" version="21">
+                    <StartStopPointRef ref="NSR:ScheduledStopPoint:S123"/>
+                    <EndStopPointRef ref="NSR:ScheduledStopPoint:S555"/>
+                </DistanceMatrixElement>
+                <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg2" version="21">
+                    <StartStopPointRef ref="NSR:ScheduledStopPoint:S19923"/>
+                    <EndStopPointRef ref="NSR:ScheduledStopPoint:S55995"/>
+                </DistanceMatrixElement>
+                <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg2-Seat" version="21">
+                    <StartStopPointRef ref="NSR:ScheduledStopPoint:S19923"/>
+                    <EndStopPointRef ref="NSR:ScheduledStopPoint:S55995"/>
+                </DistanceMatrixElement>
+            </distanceMatrixElements>
+
             <fareStructureElements>
                 <FareStructureElement id="ENT:FareStructureElement:LegSpecificationRequirement" version="1">
                     <GenericParameterAssignment id="ENT:GenericParameterAssignment:Leg" version="1" order="1">
@@ -162,10 +177,6 @@
                 <Interchanging id="ENT:Interchanging:None" version="1">
                     <CanInterchange>false</CanInterchange>
                 </Interchanging>
-               
-                <PurchaseWindow>
-                    
-                </PurchaseWindow>
             </usageParameters>
 
 
@@ -486,10 +497,7 @@
                                     <!-- This type defines the validable element parameters when access right is activated -->
                                     <TypeOfAccessRightAssignmentRef ref="ENT:TypeOfAccessRightAssignment:ActivationAndUsageAssignment"/>
                                     <ValidableElementRef ref="ENT:ValidableElement:SingleRide"/>
-                                    <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg1" version="21">
-                                        <StartStopPointRef ref="NSR:ScheduledStopPoint:S123"/>
-                                        <EndStopPointRef ref="NSR:ScheduledStopPoint:S555"/>
-                                    </DistanceMatrixElement>
+                                    <DistanceMatrixElementRef ref="ENT:DistanceMatrixElement:Leg1" version="21"/>
 
                                     <LimitationGroupingType>AND</LimitationGroupingType>
                                     <limitations>
@@ -584,10 +592,7 @@
                                     <!-- This type defines the validable element parameters when access right is activated -->
                                     <TypeOfAccessRightAssignmentRef ref="ENT:TypeOfAccessRightAssignment:ActivationAndUsageAssignment"/>
                                     <ValidableElementRef ref="ENT:ValidableElement:SingleRide" version="1"/>
-                                    <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg2" version="21">
-                                        <StartStopPointRef ref="NSR:ScheduledStopPoint:S19923"/>
-                                        <EndStopPointRef ref="NSR:ScheduledStopPoint:S55995"/>
-                                    </DistanceMatrixElement>
+                                    <DistanceMatrixElementRef ref="ENT:DistanceMatrixElement:Leg2" version="21"/>
 
                                     <LimitationGroupingType>AND</LimitationGroupingType>
                                     <limitations>
@@ -726,10 +731,7 @@
 
                                     <TypeOfAccessRightAssignmentRef ref="ENT:TypeOfAccessRightAssignment:ActivationAndUsageAssignment"/>
                                     <ValidableElementRef ref="ENT:ValidableElement:FatboySeating" version="1"/>
-                                    <DistanceMatrixElement id="ENT:DistanceMatrixElement:Leg2-Seat" version="21">
-                                        <StartStopPointRef ref="NSR:ScheduledStopPoint:S19923"/>
-                                        <EndStopPointRef ref="NSR:ScheduledStopPoint:S55995"/>
-                                    </DistanceMatrixElement>
+                                    <DistanceMatrixElementRef ref="ENT:DistanceMatrixElement:Leg2-Seat" version="21"/>
 
                                     <LimitationGroupingType>AND</LimitationGroupingType>
                                     <limitations>
