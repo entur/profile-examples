@@ -170,13 +170,18 @@
 						<OperatingDay id="ENT:OperatingDay:1" version="1">
 							<CalendarDate>2020-01-01</CalendarDate>
 						</OperatingDay>
+						<OperatingDay id="ENT:OperatingDay:3" version="1">
+							<CalendarDate>2020-01-03</CalendarDate>
+						</OperatingDay>
 					</operatingDays>
 					<operatingPeriods>
 						<OperatingPeriod id="ENT:OperatingPeriod:1" version="1">
 							<FromOperatingDayRef ref="ENT:OperatingDay:1" version="1"/>
+							<ToOperatingDayRef ref="ENT:OperatingDay:3" version="1"/>
 						</OperatingPeriod>
 						<UicOperatingPeriod id="ENT:UicOperatingPeriod:1" version="1">
 							<FromOperatingDayRef ref="ENT:OperatingDay:1" version="1"/>
+							<ToOperatingDayRef ref="ENT:OperatingDay:3" version="1"/>
 							<ValidDayBits>101</ValidDayBits>
 						</UicOperatingPeriod>
 					</operatingPeriods>
